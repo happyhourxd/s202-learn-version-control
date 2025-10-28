@@ -28,5 +28,11 @@
     "scientificName": "Macropus rufus",
     "habitat": "Australian deserts and open grasslands",
     "description": "The largest marsupial, using powerful hind legs for hopping and a strong tail for balance."
+  },
+  {
+    "commonName": "Corn Snake",
+    "scientificName": "Pantherophis guttatus",
+    "habitat":"overgrown feilds, forrest openings, trees, palmetto flatwoods",
+    "description": "Snake; Range from 2 to almost 6ft, usually orange or brown bodied with large red blotches outlined in black on their backs"
   }
 ]
